@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Serralheria Nobre Tatuapé | Serralharia no Tatuapé</title>
+<meta name="description" content="Serralheria Nobre Tatuapé é uma serralheria no Tatuapé, em São Paulo. Conte o que você precisa e receba um orçamento.">
+<meta name="theme-color" content="#926537">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&amp;family=Barlow:wght@400;500;600;700&amp;display=swap">
+<style>
+:root{
+  --marca:#926537;--marca-escura:#694928;--marca-clara:#f4f0eb;--sobre-marca:#ffffff;
+  --tinta:#17181c;--tinta-suave:#5b5e66;--linha:rgba(20,20,30,.09);--papel:#fff;--wa:#1d9e4f;
+  --f-titulo:'Big Shoulders Display',sans-serif;--f-texto:'Barlow',sans-serif;
+  --t-peso:800;--t-larg:normal;--t-caixa:uppercase;--t-esp:.01em;
+  --raio:12px;
+  --sombra:0 1px 2px rgba(16,18,27,.06),0 8px 24px -6px rgba(16,18,27,.14);
+  --sombra-forte:0 2px 6px rgba(16,18,27,.08),0 24px 48px -12px rgba(16,18,27,.32);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:var(--f-texto);color:var(--tinta);background:var(--papel);line-height:1.55;font-size:1.0625rem;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--marca);outline-offset:3px}
+svg{flex:none}
+h1,h2,.titulo{font-family:var(--f-titulo);font-weight:var(--t-peso);font-stretch:var(--t-larg);text-transform:var(--t-caixa);letter-spacing:var(--t-esp);line-height:1}
+h1{font-size:clamp(2.5rem,11.5vw,4.6rem);text-wrap:balance}
+h2{font-size:clamp(1.8rem,7.5vw,2.6rem);margin-bottom:1.1rem;text-wrap:balance;color:var(--marca-escura)}
+.faixa{padding:3.5rem 1.25rem;max-width:46rem;margin:0 auto}
+.icone{width:18px;height:18px}
+
+/* topo */
+.topo{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1.25rem;position:relative;z-index:5}
+.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;min-width:0}
+.inicial{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--marca);color:var(--sobre-marca);font-family:var(--f-titulo);font-weight:var(--t-peso);font-size:1.3rem;flex:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.logo-nome{font-weight:700;font-size:1rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:62vw}
+.topo-ligar{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:none;margin-left:.75rem;background:var(--papel);color:var(--marca-escura);box-shadow:var(--sombra)}
+.topo-ligar svg{width:19px;height:19px}
+.topo.sobre-foto{position:absolute;left:0;right:0;top:0;color:#fff}
+.topo.sobre-foto .inicial{background:rgba(255,255,255,.18);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
+.topo.sobre-foto .topo-ligar{background:rgba(255,255,255,.18);color:#fff;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
+
+/* peças comuns do topo */
+.chip{display:inline-flex;align-items:center;gap:.4rem;font-size:.85rem;font-weight:600;padding:.4rem .8rem;border-radius:999px;background:var(--papel);color:var(--marca-escura);box-shadow:var(--sombra)}
+.chip svg{width:15px;height:15px}
+.frase{font-size:1.1rem;line-height:1.45;max-width:30rem}
+.nota{display:inline-flex;align-items:center;gap:.55rem;font-size:.92rem}
+.nota strong{font-size:1.05rem}
+.estrelas{--pct:calc(var(--n) / 5 * 100%);font-size:1rem;letter-spacing:1.5px;background:linear-gradient(90deg,#f6b40e var(--pct),rgba(140,140,140,.35) var(--pct));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.acoes{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:54px;padding:.85rem 1.35rem;border-radius:16px;font-weight:700;text-decoration:none;font-size:1rem;line-height:1.2;transition:transform .15s ease}
+.btn:active{transform:scale(.98)}
+.btn svg{width:22px;height:22px}
+.btn-wa{background:var(--wa);color:#fff;flex:1 1 100%;box-shadow:0 10px 24px -10px rgba(29,158,79,.7)}
+.btn-sec{flex:1 1 auto;background:var(--papel);color:var(--marca-escura);box-shadow:inset 0 0 0 1.5px var(--linha),var(--sombra)}
+.btn-vidro{flex:1 1 auto;background:rgba(255,255,255,.16);color:#fff;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.btn-branco{background:#fff;color:var(--tinta);box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}
+.btn-branco svg{color:var(--wa)}
+
+/* ===== TOPO 1: CINEMA (foto em tela cheia) ===== */
+.h-cinema{position:relative;height:100svh;min-height:620px;max-height:940px;color:#fff;overflow:hidden;background:var(--marca-escura)}
+.h-cinema .fundo{position:absolute;inset:0}
+.h-cinema .fundo img{width:100%;height:100%;object-fit:cover;transform:scale(1.04)}
+.h-cinema .fundo::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 38%,color-mix(in srgb,var(--marca-escura) 70%,transparent) 68%,color-mix(in srgb,var(--marca-escura) 96%,#000) 100%)}
+.h-cinema .texto{position:absolute;left:0;right:0;bottom:0;padding:0 1.25rem 1.6rem;max-width:46rem;margin:0 auto}
+.h-cinema .chip{background:rgba(255,255,255,.16);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.h-cinema h1{margin:.85rem 0 .6rem;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.h-cinema .frase{opacity:.92}
+.h-cinema .nota{margin-top:.9rem;padding:.45rem .8rem;border-radius:999px;background:rgba(0,0,0,.25);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+
+/* ===== TOPO 2: EDITORIAL (foto grande + cartão flutuante) ===== */
+.h-editorial{background:var(--marca-clara);padding:0 0 2rem;border-radius:0 0 32px 32px}
+.h-editorial .texto{padding:.5rem 1.25rem 0;max-width:46rem;margin:0 auto}
+.h-editorial h1{color:var(--marca-escura);margin:.9rem 0 .6rem}
+.h-editorial .frase{color:var(--tinta-suave)}
+.h-editorial .palco{position:relative;margin:1.3rem 1.25rem 0;max-width:43.5rem}
+.h-editorial .foto-principal{width:100%;height:31vh;min-height:210px;object-fit:cover;border-radius:24px;box-shadow:var(--sombra-forte)}
+.h-editorial .foto-menor{position:absolute;right:-6px;top:-22px;width:86px;height:86px;object-fit:cover;border-radius:50%;border:4px solid var(--marca-clara);box-shadow:var(--sombra)}
+.h-editorial .cartao-nota{position:absolute;left:14px;bottom:-22px;background:var(--papel);border-radius:16px;padding:.6rem .9rem;box-shadow:var(--sombra-forte);display:flex;align-items:center;gap:.6rem}
+.h-editorial .cartao-nota .grande{font-family:var(--f-titulo);font-size:1.7rem;line-height:1;color:var(--marca-escura)}
+.h-editorial .cartao-nota small{display:block;font-size:.78rem;color:var(--tinta-suave);line-height:1.2}
+.h-editorial .acoes{padding:0 1.25rem;margin-top:2.4rem;max-width:46rem;margin-left:auto;margin-right:auto}
+
+/* ===== TOPO 3: BLOCO (faixa de cor + selo carimbado) ===== */
+.h-bloco{position:relative}
+.h-bloco .faixa-cor{background:var(--marca);color:var(--sobre-marca);padding:0 0 7.5rem;background-image:radial-gradient(120% 80% at 100% 0%,rgba(255,255,255,.16),transparent 60%),repeating-linear-gradient(135deg,rgba(255,255,255,.045) 0 2px,transparent 2px 14px)}
+.h-bloco .topo{color:var(--sobre-marca)}
+.h-bloco .topo .inicial{background:var(--sobre-marca);color:var(--marca-escura)}
+.h-bloco .texto{padding:.6rem 1.25rem 0;max-width:46rem;margin:0 auto}
+.h-bloco .chip{background:rgba(255,255,255,.16);color:var(--sobre-marca);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
+.h-bloco h1{margin:.9rem 0 .55rem}
+.h-bloco .frase{opacity:.9}
+.h-bloco .palco{position:relative;margin:-6.3rem 1.25rem 0;max-width:43.5rem}
+.h-bloco .palco img{width:100%;height:27vh;min-height:190px;object-fit:cover;border-radius:22px;box-shadow:var(--sombra-forte);border:5px solid var(--papel)}
+.h-bloco .selo{position:absolute;right:-4px;bottom:-30px;width:96px;height:96px;border-radius:50%;background:var(--papel);color:var(--marca-escura);display:grid;place-content:center;text-align:center;transform:rotate(-9deg);box-shadow:var(--sombra-forte)}
+.h-bloco .selo b{font-family:var(--f-titulo);font-size:1.75rem;line-height:1}
+.h-bloco .selo .estrelas{font-size:.62rem;letter-spacing:.5px;margin:.2rem 0}
+.h-bloco .selo small{font-size:.62rem;font-weight:700;letter-spacing:.02em}
+.h-bloco .acoes{padding:0 1.25rem;max-width:46rem;margin:2.1rem auto 0}
+
+/* ===== TOPO 4: MOSAICO (três fotos) ===== */
+.h-mosaico{background:var(--marca-clara);padding-bottom:2rem;border-radius:0 0 32px 32px}
+.h-mosaico .grade{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:1fr 1fr;gap:6px;height:30vh;min-height:220px;margin:.25rem 1.25rem 0;max-width:43.5rem}
+.h-mosaico .grade img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.h-mosaico .grade img:first-child{grid-row:1 / 3;border-radius:22px 14px 14px 22px}
+.h-mosaico .grade img:nth-child(2){border-top-right-radius:22px}
+.h-mosaico .grade img:nth-child(3){border-bottom-right-radius:22px}
+.h-mosaico .cartao{position:relative;margin:-2.2rem 1.25rem 0;background:var(--papel);border-radius:24px;padding:1.3rem 1.2rem 1.3rem;box-shadow:var(--sombra-forte);max-width:43.5rem}
+.h-mosaico .cartao h1{font-size:clamp(2.1rem,9.5vw,3.6rem);color:var(--marca-escura);margin:.7rem 0 .5rem}
+.h-mosaico .cartao .chip{box-shadow:none;background:var(--marca-clara)}
+.h-mosaico .cartao .frase{color:var(--tinta-suave);font-size:1.02rem}
+.h-mosaico .cartao .nota{margin-top:.75rem}
+.h-mosaico .cartao .acoes{margin-top:1.1rem}
+
+/* aberto agora */
+.aberto{display:inline-flex;align-items:center;gap:.4rem;font-size:.82rem;font-weight:700}
+.aberto[hidden]{display:none}
+.aberto::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.25)}
+
+/* faixa de confiança */
+.confianca{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;padding:1.4rem 1.25rem 0;max-width:46rem;margin:0 auto}
+.confianca div{background:var(--papel);border-radius:16px;padding:.85rem .7rem;box-shadow:inset 0 0 0 1px var(--linha);text-align:center}
+.confianca b{display:block;font-family:var(--f-titulo);font-size:1.45rem;line-height:1.05;color:var(--marca-escura)}
+.confianca div:last-child b{font-size:1.08rem;line-height:1.15;padding-top:.15rem}
+.confianca span{font-size:.78rem;color:var(--tinta-suave);line-height:1.25;display:block;margin-top:.25rem}
+
+/* sobre e serviços */
+.sobre .lead{font-size:1.2rem;line-height:1.55;max-width:36rem}
+.servicos{list-style:none;margin-top:1.75rem;display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.servicos li{display:flex;flex-direction:column;gap:.6rem;padding:1rem;border-radius:var(--raio);background:var(--papel);box-shadow:inset 0 0 0 1px var(--linha);font-weight:600;line-height:1.3}
+.servicos li i{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--marca-clara);color:var(--marca-escura)}
+.servicos li i svg{width:18px;height:18px}
+
+/* galeria */
+.galeria{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;padding:0 1.25rem;max-width:46rem;margin:0 auto}
+.galeria img{width:100%;height:150px;object-fit:cover;border-radius:12px;grid-column:span 3}
+.galeria img:nth-child(3n+1){grid-column:span 6;height:230px;border-radius:18px}
+
+/* depoimentos */
+.depoimentos{background:var(--marca-clara)}
+.cartoes-depo{display:flex;gap:.75rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 1.25rem 1rem;margin:0 -1.25rem;scrollbar-width:none}
+.cartoes-depo::-webkit-scrollbar{display:none}
+.depo{flex:0 0 84%;scroll-snap-align:start;background:var(--papel);border-radius:22px;padding:1.4rem 1.3rem;box-shadow:var(--sombra);position:relative}
+.depo::before{content:"\201C";position:absolute;right:1rem;top:-.2rem;font-family:Georgia,serif;font-size:5rem;line-height:1;color:var(--marca);opacity:.18}
+.depo blockquote{font-size:1.02rem;line-height:1.55;margin-top:.7rem}
+.depo figcaption{margin-top:1rem;display:flex;align-items:center;gap:.6rem;font-size:.92rem;font-weight:600}
+.depo figcaption i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--marca);color:var(--sobre-marca);font-style:normal;font-weight:700}
+.depo figcaption small{display:block;font-weight:400;color:var(--tinta-suave);font-size:.8rem}
+
+/* números */
+.numeros{background:var(--marca-escura);color:#fff;text-align:center}
+.numeros .faixa{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;padding:2.5rem 1.25rem}
+.numeros b{display:block;font-family:var(--f-titulo);font-size:2.2rem;line-height:1}
+.numeros span{font-size:.8rem;opacity:.8;display:block;margin-top:.35rem;line-height:1.25}
+
+/* visite */
+.mapa{width:100%;height:220px;border:0;border-radius:20px;box-shadow:var(--sombra);margin:1rem 0 1.2rem;background:var(--marca-clara)}
+.horario{display:grid;grid-template-columns:auto 1fr;gap:.45rem 1.25rem;margin:0 0 1.5rem;padding:1.1rem 1.2rem;border-radius:20px;box-shadow:inset 0 0 0 1px var(--linha)}
+.horario dt{text-transform:capitalize}
+.horario dd{color:var(--tinta-suave);text-align:right}
+.horario .hoje{font-weight:700;color:var(--marca-escura)}
+.endereco{display:flex;gap:.6rem;align-items:flex-start;font-size:1.02rem}
+.endereco svg{margin-top:.2rem;color:var(--marca)}
+
+/* chamada final */
+.final{background:var(--marca);color:var(--sobre-marca);text-align:center;background-image:radial-gradient(100% 70% at 50% 0%,rgba(255,255,255,.18),transparent 70%)}
+.final h2{color:inherit}
+.final p{opacity:.9}
+.final .acoes{justify-content:center}
+.final .btn-wa{background:#fff;color:var(--tinta)}
+.final .btn-wa svg{color:var(--wa)}
+
+.rodape{background:#121317;color:#c4c6cd;font-size:.86rem;padding:2.2rem 1.25rem 6.5rem;text-align:center}
+.rodape p+p{margin-top:.6rem}
+.rodape strong{color:#fff}
+.rodape .credito{font-size:.78rem;opacity:.7;max-width:34rem;margin-left:auto;margin-right:auto}
+
+.barra{position:fixed;left:.6rem;right:.6rem;bottom:calc(.6rem + env(safe-area-inset-bottom));z-index:10;display:flex;gap:.5rem;padding:.45rem;border-radius:20px;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:var(--sombra-forte);transform:translateY(140%);transition:transform .3s ease}
+.barra.on{transform:none}
+.barra .btn{min-height:48px;flex:1;border-radius:14px}
+.barra .btn-sec{flex:0 0 52px;padding:0}
+
+@media (min-width:760px){
+  .btn-wa{flex:0 1 auto}
+  .h-editorial .foto-principal,.h-mosaico .grade,.h-bloco .palco img{height:46vh}
+  .depo{flex-basis:46%}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+<main id="inicio">
+
+<section class="h-mosaico">
+  
+<header class="topo ">
+  <a class="logo" href="#inicio"><span class="inicial" aria-hidden="true">S</span><span class="logo-nome">Serralheria Nobre Tatuapé</span></a>
+  <a class="topo-ligar" href="tel:+5511972646933" aria-label="Ligar para Serralheria Nobre Tatuapé"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg></a>
+</header>
+
+  <div class="grade">
+    <img src="img/1.jpg" alt="Serralheria Nobre Tatuapé" fetchpriority="high"><img src="img/2.jpg" alt=""><img src="img/3.jpg" alt="">
+  </div>
+  <div class="cartao">
+    <span class="chip"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Serralharia no Tatuapé</span>
+    <h1>Serralheria Nobre Tatuapé</h1>
+    <p class="frase">Serralheria no Tatuapé</p>
+    <p class="nota"><span class="estrelas" style="--n:4.6" aria-hidden="true">★★★★★</span><span><strong>4,6</strong> · 10 avaliações no Google</span></p>
+    
+<div class="acoes" id="acoes-hero">
+  <a class="btn btn-wa " href="https://wa.me/5511972646933?text=Ol%C3%A1%21%20Vi%20o%20site%20de%20Serralheria%20Nobre%20Tatuap%C3%A9%20e%20gostaria%20de%20um%20or%C3%A7amento."><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3Z"/></svg>Pedir orçamento no WhatsApp</a>
+  <a class="btn btn-sec" href="tel:+5511972646933"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>Ligar</a>
+</div>
+
+  </div>
+</section>
+
+
+<div class="confianca">
+  <div><b>4,6★</b><span>nota no Google</span></div>
+  <div><b>6 dias</b><span>abertos por semana</span></div>
+  <div><b>Tatuapé</b><span>São Paulo</span></div>
+</div>
+
+<section class="sobre faixa">
+  <h2>O que fazemos</h2>
+  <p class="lead">Serralheria Nobre Tatuapé é uma serralheria no Tatuapé, em São Paulo. Conte o que você precisa e receba um orçamento.</p>
+  <ul class="servicos"><li><i><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></i>Portões</li><li><i><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></i>Grades</li><li><i><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></i>Estruturas metálicas</li><li><i><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></i>Manutenção e reparos</li></ul>
+</section>
+
+
+<section class="galeria" aria-label="Fotos">
+  <img src="img/2.jpg" alt="Foto de Serralheria Nobre Tatuapé" loading="lazy"><img src="img/3.jpg" alt="Foto de Serralheria Nobre Tatuapé" loading="lazy"><img src="img/4.jpg" alt="Foto de Serralheria Nobre Tatuapé" loading="lazy"><img src="img/5.jpg" alt="Foto de Serralheria Nobre Tatuapé" loading="lazy"><img src="img/6.jpg" alt="Foto de Serralheria Nobre Tatuapé" loading="lazy">
+</section>
+
+
+
+<section class="numeros"><div class="faixa">
+  <div><b>4,6</b><span>nota média no Google</span></div>
+  <div><b>10</b><span>avaliações de clientes</span></div>
+  <div><b>8</b><span>fotos do trabalho</span></div>
+</div></section>
+
+
+
+<section class="depoimentos"><div class="faixa">
+  <h2>Quem já foi, recomenda</h2>
+  <div class="cartoes-depo">
+  
+    <figure class="depo">
+      <span class="estrelas" style="--n:5" aria-label="5 de 5 estrelas">★★★★★</span>
+      <blockquote>Profissional de alta qualidade atendimento nota mil pontual com certeza voltarei mais vezes a procura o serviço</blockquote>
+      <figcaption><i aria-hidden="true">M</i><span>Marcio da fan 150<small>avaliação no Google</small></span></figcaption>
+    </figure>
+  
+    <figure class="depo">
+      <span class="estrelas" style="--n:5" aria-label="5 de 5 estrelas">★★★★★</span>
+      <blockquote>A Melhor Serralheria de São Paulo. Atendimento, Serviço e Qualidade nota 10 !!!</blockquote>
+      <figcaption><i aria-hidden="true">O</i><span>Oscar Hayashi Menezes<small>avaliação no Google</small></span></figcaption>
+    </figure>
+  
+  </div>
+</div></section>
+
+
+<section class="visite faixa">
+  <h2>Venha nos visitar</h2>
+  <p class="endereco"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>R. Restinga, 20 - Tatuapé, São Paulo - SP, 03065-020</span></p>
+  <iframe class="mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de Serralheria Nobre Tatuapé" src="https://maps.google.com/maps?q=Serralheria%20Nobre%20Tatuap%C3%A9%2C%20R.%20Restinga%2C%2020%20-%20Tatuap%C3%A9%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2003065-020&z=16&output=embed"></iframe>
+  
+  <dl class="horario"><dt data-dia="0">segunda-feira</dt><dd data-dia="0" data-horas="08:00–18:00">08:00–18:00</dd><dt data-dia="1">terça-feira</dt><dd data-dia="1" data-horas="08:00–18:00">08:00–18:00</dd><dt data-dia="2">quarta-feira</dt><dd data-dia="2" data-horas="08:00–18:00">08:00–18:00</dd><dt data-dia="3">quinta-feira</dt><dd data-dia="3" data-horas="08:00–18:00">08:00–18:00</dd><dt data-dia="4">sexta-feira</dt><dd data-dia="4" data-horas="08:00–18:00">08:00–18:00</dd><dt data-dia="5">sábado</dt><dd data-dia="5" data-horas="08:00–14:00">08:00–14:00</dd><dt data-dia="6">domingo</dt><dd data-dia="6" data-horas="Fechado">Fechado</dd></dl>
+  
+  <div class="acoes">
+    <a class="btn btn-sec" href="https://www.google.com/maps/place/Serralheria+Nobre+Tatuap%C3%A9/data=!4m7!3m6!1s0x94ce5f6966795643:0xc63570331961e533!8m2!3d-23.5391838!4d-46.579508!16s%2Fg%2F11w9nhw67b!19sChIJQ1Z5ZmlfzpQRM-VhGTNwNcY" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Como chegar</a>
+    
+  </div>
+</section>
+
+<section class="final"><div class="faixa">
+  <h2>Peça seu orçamento</h2>
+  <p>Fale agora pelo WhatsApp ou ligue: (11) 97264-6933</p>
+  <div class="acoes"><a class="btn btn-wa" href="https://wa.me/5511972646933?text=Ol%C3%A1%21%20Vi%20o%20site%20de%20Serralheria%20Nobre%20Tatuap%C3%A9%20e%20gostaria%20de%20um%20or%C3%A7amento."><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3Z"/></svg>Pedir orçamento no WhatsApp</a></div>
+</div></section>
+</main>
+
+<footer class="rodape">
+  <p>Site de demonstração criado pela <strong>Avision</strong></p>
+  <p class="credito">Fotos e avaliações: perfil do negócio no Google Maps (avaliações de Marcio da fan 150 e Oscar Hayashi Menezes).</p>
+</footer>
+
+<nav class="barra" id="barra" aria-label="Contato rápido">
+  <a class="btn btn-wa" href="https://wa.me/5511972646933?text=Ol%C3%A1%21%20Vi%20o%20site%20de%20Serralheria%20Nobre%20Tatuap%C3%A9%20e%20gostaria%20de%20um%20or%C3%A7amento."><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3Z"/></svg>Pedir orçamento</a>
+  <a class="btn btn-sec" href="tel:+5511972646933" aria-label="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg></a>
+</nav>
+
+<script>
+(function(){
+  var b=document.getElementById('barra'),a=document.getElementById('acoes-hero');
+  if('IntersectionObserver' in window&&a){new IntersectionObserver(function(e){b.classList.toggle('on',!e[0].isIntersecting)}).observe(a)}
+  var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var hoje=(agora.getDay()+6)%7;
+  document.querySelectorAll('[data-dia="'+hoje+'"]').forEach(function(el){el.classList.add('hoje')});
+})();
+</script>
+</body>
+</html>
